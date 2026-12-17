@@ -251,9 +251,11 @@ def run(data):
 
 
 def main():
+    names = []
     if os.path.isdir("/input"):
         names = [name for name in os.listdir("/input")
                  if name.endswith(".in")]
+    if names:
         name = sorted(names)[0]
         with open(os.path.join("/input", name), "rb") as fh:
             data = fh.read()
